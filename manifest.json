@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "FloatFrame — Universal Picture-in-Picture",
+  "version": "1.1.0",
+  "description": "Pop any playing video into an always-on-top floating window with 1 click or Alt+P, plus quick playback controls.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "tabs"
+  ],
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "FloatFrame (Alt+P)"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "commands": {
+    "toggle-pip": {
+      "suggested_key": {
+        "default": "Alt+P"
+      },
+      "description": "Toggle Picture-in-Picture"
+    }
+  }
+}

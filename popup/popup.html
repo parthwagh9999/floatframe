@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>FloatFrame</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+  <div class="app" style="min-height:380px">
+    <header class="header">
+      <div class="brand">
+        <div class="brand-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="3" width="20" height="14" rx="2"/><rect x="12" y="10" width="8" height="5" rx="1" fill="currentColor"/></svg></div>
+        <div><h1>FloatFrame</h1><span class="sub">Universal Picture-in-Picture</span></div>
+      </div>
+      <span class="pill muted" id="pipStatusPill">Idle</span>
+    </header>
+
+    <button class="btn btn-primary" id="pipBtn" style="padding:11px">Pop Out Active Video (Alt+P)</button>
+    <div id="pipMsg" style="font-size:11.5px;color:var(--muted);text-align:center;display:none"></div>
+
+    <section class="card col" id="ctrlCard">
+      <div class="row">
+        <span class="section-label" style="margin:0">Quick Playback Controls</span>
+        <button class="btn btn-ghost" id="resetPipBtn" style="padding:2px 8px;font-size:11px">Exit PiP / Reset</button>
+      </div>
+      <div class="row" style="gap:6px">
+        <button class="btn" id="cSeekBack" style="flex:1;padding:6px 8px">−10s</button>
+        <button class="btn" id="cPlayPause" style="flex:1.2;padding:6px 8px">Play / Pause</button>
+        <button class="btn" id="cSeekFwd" style="flex:1;padding:6px 8px">+10s</button>
+        <button class="btn" id="cMute" style="flex:1;padding:6px 8px">Mute</button>
+      </div>
+      <div class="row" style="gap:6px">
+        <span style="font-size:11px;color:var(--muted)">Speed:</span>
+        <button class="btn speed-btn" data-spd="1" style="flex:1;padding:5px 8px">1×</button>
+        <button class="btn speed-btn" data-spd="1.5" style="flex:1;padding:5px 8px">1.5×</button>
+        <button class="btn speed-btn" data-spd="2" style="flex:1;padding:5px 8px">2×</button>
+      </div>
+    </section>
+
+    <section class="card col">
+      <span class="section-label" style="margin:0">Audible Tabs (Jump or Pop Out)</span>
+      <div class="list" id="audList" style="max-height:150px"></div>
+    </section>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
