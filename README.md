@@ -6,6 +6,16 @@
 
 ![FloatFrame Preview](docs/preview.png)
 
+## What It Can Do (Screenshots)
+
+| 1. Floating PiP Console | 2. Smart Video Check |
+| :---: | :---: |
+| ![1. Floating PiP Console](docs/01-overview.png)<br>_Pop active HTML5 video streams into an Always-on-Top window._ | ![2. Smart Video Check](docs/02-action.png)<br>_Gracefully detects stream readiness before engaging Picture-in-Picture._ |
+
+| 3. Quick Transport & Shortcuts | 4. Safe Idle State |
+| :---: | :---: |
+| ![3. Quick Transport & Shortcuts](docs/03-controls.png)<br>_Configure quick seek/skip or Alt+P floating toggle controls._ | ![4. Safe Idle State](docs/04-result.png)<br>_Clean status indicator without interfering with tab audio._ |
+
 ## Overview
 Pop any playing video into an always-on-top floating window with 1 click or Alt+P, plus quick playback controls. Built using `Toolbar Action Popup, Background Service Worker` with `chrome.storage.local` persistence and zero external dependencies.
 
@@ -57,6 +67,10 @@ background.js
 manifest.json
 docs/
   preview.png
+  01-overview.png
+  02-action.png
+  03-controls.png
+  04-result.png
 icons/
   icon128.png
   icon16.png
